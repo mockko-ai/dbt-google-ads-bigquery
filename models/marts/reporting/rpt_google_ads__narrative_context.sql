@@ -117,9 +117,8 @@ movers as (
 anomaly_ranked as (
 
     select
-        customer_id,
-        date_trunc(date_day, week(monday)) as week_start,
         *,
+        date_trunc(date_day, week(monday)) as week_start,
         row_number() over (
             partition by customer_id, date_trunc(date_day, week(monday))
             order by anomaly_score desc, date_day, campaign_id
