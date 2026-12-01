@@ -3,6 +3,13 @@
 All notable changes to this package are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-01
+
+### Fixed
+
+- `rpt_google_ads__narrative_context` failed with `column name customer_id is ambiguous`: the anomaly ranking step selected
+  `customer_id` both explicitly and through `*`.
+
 ## [0.2.0] - 2026-11-25
 
 ### Added
